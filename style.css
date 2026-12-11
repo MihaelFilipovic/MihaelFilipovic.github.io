@@ -80,4 +80,81 @@ nav {
   transform: scale(1.05);
 
 }
+#hero {
+  height: 290px;
+  background-image: url("https://www.belupo.hr/uploads/2025/11/Untitled_Panorama-33-1-scaled.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+#segment-onama {
+  height: 600px;
+  background-color: #f1f1f1;
+  display: flex;
+}
+#segment-onama-centar {
+  width: 60%;
+  height:500px;
+  margin: auto;
+  display: flex;
+}
+#segment-onama-slika {
+  width:50%;
+  padding: 20px;
+}
+#segment-onama-tekst {
+  width:50%;
+  padding: 20px;
+}
+#segment-onama-tekst h2 {
+  color: #E80D0F;
+  font-size: 32px;
+}
+#segment-onama-tekst p {
+  font-size: 16px;
+  padding-bottom: 16px;
+  padding-top: 10px;
+  color:rgb(68, 68, 68);
+}
+#segment-onama-tekst button {
+  position: relative;
+  padding: 18px;
+  border: none;
+  border-radius: 16px;
+  color: #E80D0F;
+  font-size: 16px;
+  font-weight: 700;
+  width: 50%;
+  background: transparent;
+  cursor: pointer;
+}
 
+#segment-onama-tekst button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px dashed #E80D0F;
+  border-radius: 16px;
+  transition:  200ms;
+  pointer-events: none;
+}
+
+#segment-onama-tekst button:hover::before {
+  transform: scale(1.05);
+}
+#segment-reklame {
+  height:250px;
+  background-color: white;
+}
+#segment-izbornik {
+  height: 400px;
+  background-color: #f7f7f7;
+}
+#segment-drustvenemreze {
+  height: 80px;
+  background-color: white;
+}
+footer {
+  height: 350px;
+  background-color: #f7f7f7;
+}
